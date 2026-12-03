@@ -148,7 +148,7 @@ A collection of projects, experiments, and ideas developed throughout my journey
 
 <div align="center">
 
-<a href="https://github.com/bayering?tab=repositories">
+<a href="https://github.com/bayeringg?tab=repositories">
   <img src="https://img.shields.io/badge/Explore%20My%20Repositories-7B4FD4?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -160,13 +160,13 @@ A collection of projects, experiments, and ideas developed throughout my journey
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bayering&show_icons=true&count_private=true&hide_border=true&bg_color=08081A&title_color=7B4FD4&icon_color=2FD4F4&text_color=E0E8FF&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bayeringg&show_icons=true&count_private=true&hide_border=true&bg_color=08081A&title_color=7B4FD4&icon_color=2FD4F4&text_color=E0E8FF&include_all_commits=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayering&layout=compact&hide_border=true&bg_color=08081A&title_color=7B4FD4&text_color=E0E8FF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayeringg&layout=compact&hide_border=true&bg_color=08081A&title_color=7B4FD4&text_color=E0E8FF" />
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bayering&hide_border=true&background=08081A&ring=7B4FD4&fire=2FD4F4&currStreakLabel=E0E8FF&sideLabels=E0E8FF&currStreakNum=2FD4F4&sideNums=7B4FD4&dates=8A91B8" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bayeringg&hide_border=true&background=08081A&ring=7B4FD4&fire=2FD4F4&currStreakLabel=E0E8FF&sideLabels=E0E8FF&currStreakNum=2FD4F4&sideNums=7B4FD4&dates=8A91B8" />
 
 </div>
 
